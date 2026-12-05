@@ -1,0 +1,7 @@
+{
+  "name": "plank-rise",
+  "version": "0.7.1",
+  "description": "plank-rise",
+  "main": "./src/p2.js",
+  "license": "MIT"
+}
